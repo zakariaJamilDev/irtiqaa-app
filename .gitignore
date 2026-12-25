@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.env*
+*.jks
+*.keystore
+key.properties
+node_modules/
+.vscode/
+.idea/
